@@ -1,94 +1,185 @@
-# BELT — Site de présentation des codes promotionnels partagés par le pronostiqueur BELT
+# BELT --- PRONOS
 
-BELT désigne l’identité du pronostiqueur, et non un code unique ou le nom d’un bookmaker. Cette version conserve l’identité visuelle du site fourni (thèmes clair/sombre, typographies, tickets, animations, préchargeur, navigation, FAQ et styles) et rend les différentes zones promotionnelles réutilisables.
+Site vitrine de BELT dédié à la présentation des codes promotionnels,
+des offres associées et des liens d'inscription des bookmakers.
 
-## Structure
+L'interface propose une expérience responsive avec navigation par
+sections, thèmes clair/sombre, tickets promotionnels dynamiques,
+catalogue de codes, tutoriel vidéo, FAQ et accès aux canaux sociaux.
 
-- `index.html` : sections et structure générale du site.
-- `css/style.css` : styles du site et règles complémentaires des carrousels, du catalogue et des réseaux sociaux.
-- `js/main.js` : interactions, génération des tickets, carrousels, copie des codes et affichage du catalogue en grille fixe.
-- `js/promos.js` : données à modifier pour ajouter des codes et configurer les réseaux sociaux.
-- `preview.jpg` : aperçu d'origine conservé.
+## Aperçu du projet
 
-## Ajouter un bookmaker / code promotionnel
+-   **Interface :** HTML5, CSS3 et JavaScript vanilla.
+-   **Thèmes :** clair et sombre, avec détection du thème système.
+-   **Promotions :** données centralisées dans `js/promos.js`.
+-   **Catalogue :** affichage des fiches en grille ou en liste.
+-   **Interactions :** carrousels, copie des codes, navigation mobile,
+    FAQ et notifications.
+-   **Tutoriel :** vidéo locale d'inscription aux bookmakers.
+-   **Réseaux :** WhatsApp, TikTok, Telegram et Fluxer.
 
-1. Ouvrez `js/promos.js`.
-2. Dans `window.BELT_PROMOS`, copiez un objet complet déjà présent, de l'accolade ouvrante à l'accolade fermante.
-3. Collez-le comme nouvel élément du tableau, en séparant les objets par une virgule.
-4. Modifiez au minimum `id`, `bookmaker`, `initials`, `code`, `offer`, `description`, `conditions` et `signupUrl`.
-5. Modifiez également `ticketRows`, `note` et `finePrint` si vous souhaitez personnaliser les tickets principal et inférieur.
-6. Enregistrez et rechargez le site.
+## Structure des fichiers
 
-Chaque objet ajouté apparaît automatiquement :
+``` text
+BELT/
+├── index.html
+├── README.md
+├── preview.jpg
+├── css/
+│   └── style.css
+├── js/
+│   ├── main.js
+│   └── promos.js
+└── assets/
+    └── videos/
+        └── inscription-bookmakers.mp4
+```
 
-- dans le carrousel principal ;
-- dans les boutons d'inscription et de copie synchronisés avec le ticket actif ;
-- dans le catalogue, en mode grille et en mode liste ;
-- dans le carrousel situé vers le bas de la page.
+## Lancer le site
 
-Le même code est utilisé partout pour un bookmaker donné. Le bouton « Copier » copie donc le code de la fiche affichée et le lien « S'inscrire » utilise son propre `signupUrl`.
+Le projet est un site front-end statique. Aucun serveur applicatif ni
+base de données n'est nécessaire.
 
-### Exemple de modèle à dupliquer
+1.  Téléchargez ou clonez le dépôt.
+2.  Conservez la structure des dossiers.
+3.  Ouvrez `index.html` dans un navigateur.
 
-```js
+Pour un aperçu local plus proche d'un hébergement web, lancez le dossier
+avec l'extension **Live Server** de VS Code ou avec un serveur statique
+équivalent.
+
+> La vidéo du tutoriel est chargée depuis
+> `assets/videos/inscription-bookmakers.mp4`. Gardez ce fichier à cet
+> emplacement et veillez à ce qu'il soit bien inclus lors de la mise en
+> ligne.
+
+## Gérer les codes promotionnels
+
+Toutes les fiches sont regroupées dans `js/promos.js`, dans le tableau
+`window.BELT_PROMOS`.
+
+Pour ajouter une fiche :
+
+1.  Ouvrez `js/promos.js`.
+2.  Repérez `window.BELT_PROMOS`.
+3.  Copiez un objet complet existant.
+4.  Collez-le comme nouvel élément du tableau, en le séparant du
+    précédent par une virgule.
+5.  Attribuez-lui un `id` unique et adaptez les champs à la nouvelle
+    fiche.
+6.  Enregistrez puis rechargez le site.
+
+### Champs d'une fiche
+
+  Champ           Rôle
+  --------------- ---------------------------------------------
+  `id`            Identifiant unique de la fiche.
+  `bookmaker`     Nom du bookmaker affiché.
+  `initials`      Initiales utilisées dans le repère visuel.
+  `code`          Code affiché et copié par les boutons.
+  `offer`         Résumé de l'offre affiché sur le ticket.
+  `description`   Texte de présentation de la fiche.
+  `conditions`    Conditions associées à l'offre.
+  `signupUrl`     Lien d'inscription propre à cette fiche.
+  `status`        Statut affiché sur la fiche.
+  `details`       Informations ou catégories complémentaires.
+  `note`          Note courte associée au ticket principal.
+  `ticketRows`    Lignes d'informations du ticket principal.
+  `finePrint`     Mention courte au bas du ticket secondaire.
+
+### Modèle à dupliquer
+
+``` js
 {
   id: "identifiant-unique",
   bookmaker: "NOM DU BOOKMAKER",
   initials: "XX",
-  code: "VOTRE_CODE",
-  offer: "Résumé exact de l'offre",
-  description: "Description vérifiée de l'offre.",
-  conditions: "Conditions vérifiées auprès du bookmaker.",
-  signupUrl: "https://URL-OFFICIELLE-OU-LIEN-AFFILIE",
-  status: "Disponible",
-  details: "Catégories ou informations utiles",
-  note: "Note courte affichée sous les boutons du grand carrousel.",
+  code: "CODE_PROMO",
+  offer: "Résumé de l’offre",
+  description: "Texte de présentation.",
+  conditions: "Conditions de l’offre.",
+  signupUrl: "https://exemple.com/inscription",
+  status: "Fiche disponible",
+  details: "Sport · E-sport · Casino",
+  note: "Note associée au ticket.",
   ticketRows: [
     { label: "Information 1", value: "Valeur 1" },
     { label: "Information 2", value: "Valeur 2", highlight: true }
   ],
-  finePrint: "Conditions courtes affichées dans le ticket inférieur."
+  finePrint: "Mention affichée au bas du ticket."
 }
 ```
 
-Ne publiez que des codes, liens, bonus et conditions que vous avez réellement vérifiés. Les valeurs de démonstration de ce modèle doivent être remplacées.
+Les fiches ajoutées au tableau alimentent automatiquement les zones
+promotionnelles prévues dans le site : carrousel principal, catalogue,
+boutons d'inscription et de copie, ainsi que le carrousel inférieur.
+Pour une fiche utilisant les mêmes champs, il n'est pas nécessaire de
+créer manuellement une nouvelle carte dans `index.html`.
 
-## Modifier les réseaux sociaux
+**Important :** donnez un `id` différent à chaque objet, y compris
+lorsque plusieurs fiches concernent le même bookmaker.
 
-Dans le même fichier `js/promos.js`, repérez `window.BELT_SOCIALS` :
+## Gérer les réseaux sociaux
 
-- `whatsapp` : le lien du canal WhatsApp ; le lien déjà présent dans le site a été conservé.
-- `tiktok` : remplacez `url: ""` par l'adresse de votre profil TikTok.
-- `telegram` : remplacez `url: ""` par l'adresse de votre canal ou profil Telegram.
+Dans `js/promos.js`, modifiez le tableau `window.BELT_SOCIALS`.
 
-Les icônes sont déjà intégrées. Tant qu'une URL est vide, le bouton correspondant reste visuellement désactivé et ne mène nulle part.
+Chaque entrée utilise les champs suivants :
 
-## Grille et liste
+-   `id` : identifiant du réseau ;
+-   `label` : nom affiché ;
+-   `url` : adresse de destination ;
+-   `color` : classe visuelle de l'icône.
 
-- **Grille** : les fiches sont présentées côte à côte en colonnes.
-- **Liste** : chaque bookmaker apparaît sur une ligne horizontale avec ses informations et ses boutons regroupés.
+Les entrées prévues dans la version actuelle sont `whatsapp`, `tiktok`,
+`telegram` et `fluxer`. Renseignez l'URL correspondante dans le champ
+`url`. Une URL vide laisse le bouton concerné désactivé.
 
-Les deux affichages sont générés depuis `window.BELT_PROMOS` : il n'est pas nécessaire de copier manuellement du HTML pour chaque nouvelle fiche.
+## Modifier le contenu et l'apparence
 
-## Informations à vérifier
+-   **Textes, sections et structure :** `index.html`.
+-   **Couleurs, typographies, espacements, responsive et animations :**
+    `css/style.css`.
+-   **Interactions, carrousels, catalogue, FAQ, menu mobile et copie des
+    codes :** `js/main.js`.
+-   **Codes, offres, liens et réseaux :** `js/promos.js`.
+-   **Vidéo du tutoriel :** `assets/videos/inscription-bookmakers.mp4`.
 
-Le code `BELT7`, le lien 1XBET et les informations de l'offre déjà présentes dans le ZIP reçu ont été conservés pour la fiche 1XBET. Aucune autre offre ni aucun autre code n'a été inventé. Vérifiez toujours les conditions et les liens avant publication.
+Le catalogue propose deux présentations : une grille de fiches et une
+vue en liste. Les deux affichages utilisent les données de
+`window.BELT_PROMOS`.
 
+## Tutoriel vidéo
 
-## Ajouter des tickets promotionnels
+La section « Guide d'inscription » utilise une vidéo HTML5 locale. Pour
+la remplacer, gardez le chemin
+`assets/videos/inscription-bookmakers.mp4`, ou modifiez la valeur de
+`src` dans `index.html` si vous choisissez un autre emplacement.
 
-Ouvrez `js/promos.js`, puis cherchez `window.BELT_PROMOS`. La liste contient
-quatre entrées : le premier ticket et trois modèles à personnaliser. Les
-modèles 2, 3 et 4 utilisent des valeurs neutres de démonstration : remplacez-les
-avant publication.
+## Mise en ligne
 
-- Pour ajouter un cinquième ticket : copiez un objet complet entre `{` et `}`,
-  collez-le avant le `];` final de `BELT_PROMOS`, puis donnez-lui un `id` unique.
-- Ne copiez pas les crochets `[` et `]` qui entourent toute la liste.
-- Une virgule sépare deux objets : `},` entre deux fiches.
-- Il n'est pas nécessaire de modifier `index.html` ni `main.js` pour ajouter
-  une fiche qui utilise les mêmes champs.
+Le site peut être hébergé sur GitHub Pages ou sur tout hébergement
+acceptant les fichiers statiques.
 
-Le carrousel principal, le carrousel inférieur et le catalogue sont alimentés
-automatiquement depuis cette liste. La grille affiche deux colonnes sur grand
-écran et une colonne sur téléphone. Le mode liste empile les fiches verticalement.
+Pour GitHub Pages :
+
+1.  Envoyez le contenu du dossier du site dans le dépôt.
+2.  Dans les paramètres du dépôt, ouvrez **Pages**.
+3.  Sélectionnez la branche et le dossier contenant `index.html`
+    (généralement `/root` si les fichiers sont à la racine).
+4.  Enregistrez, puis attendez la publication du site.
+
+Veillez à conserver les chemins relatifs des fichiers CSS, JavaScript et
+vidéo.
+
+## Personnalisation de l'aperçu de partage
+
+Le fichier `preview.jpg` est utilisé comme visuel d'aperçu dans les
+métadonnées Open Graph et Twitter/X définies dans `index.html`. Si vous
+remplacez ce visuel, conservez le nom `preview.jpg` ou mettez à jour les
+métadonnées `og:image` et `twitter:image`.
+
+------------------------------------------------------------------------
+
+**BELT --- PRONOS**\
+Site de présentation des codes promotionnels et des ressources
+d'inscription.
