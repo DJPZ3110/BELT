@@ -1,902 +1,1074 @@
+
 <!DOCTYPE html>
 <html lang="fr" data-theme="dark">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>BELT7 Officiel</title>
-<meta name="description" content="BELT7 : code promo officiel 1XBET. Activez jusqu'à +200% de bonus sur votre premier dépôt en l'inscrivant lors de votre inscription." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Open Graph (Facebook, WhatsApp, Telegram, LinkedIn...) -->
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="BELT7" />
-<meta property="og:title" content="BELT7 — Code promo officiel 1XBET" />
-<meta property="og:description" content="Activez jusqu'à +200% de bonus sur 1XBET avec le code BELT7. Sport, e-sport et casino." />
-<meta property="og:image" content="https://djpz3110.github.io/BELT7/preview.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:url" content="https://djpz3110.github.io/BELT7/" />
-<meta property="og:locale" content="fr_FR" />
+  <title>BELT — PRONOS</title>
 
-<!-- Twitter / X Card -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="BELT7 — Code promo officiel 1XBET" />
-<meta name="twitter:description" content="Activez jusqu'à +200% de bonus sur 1XBET avec le code BELT7." />
-<meta name="twitter:image" content="https://djpz3110.github.io/BELT7/preview.jpg" />
+  <meta name="description" content="BELT : retrouvez les codes promos associés aux différents bookmakers, leurs offres et leurs conditions.">
 
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BELT">
+  <meta property="og:title" content="BELT — Codes promotionnels">
+  <meta property="og:description" content="Découvrez les codes promotionnels BELT, les offres disponibles et leurs conditions.">
+  <meta property="og:image" content="https://djpz3110.github.io/BELT/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://djpz3110.github.io/BELT/">
+  <meta property="og:locale" content="fr_FR">
 
-<style>
-/* ============ RESET ============ */
-*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
-html { scroll-behavior:smooth; }
-body {
-  font-family:'Inter', sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.6;
-  overflow-x:hidden;
-  transition:background .4s ease, color .4s ease;
-}
-a { color:inherit; text-decoration:none; }
-img { max-width:100%; display:block; }
-button { font-family:inherit; }
-.container { max-width:1180px; margin:0 auto; padding:0 24px; }
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BELT — Codes promotionnels">
+  <meta name="twitter:description" content="Découvrez les codes promotionnels BELT et leurs conditions.">
+  <meta name="twitter:image" content="https://djpz3110.github.io/BELT/preview.jpg">
 
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
-}
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-/* ============ THEME TOKENS ============ */
-:root {
-  --font-display:'Sora', sans-serif;
-  --font-mono:'JetBrains Mono', monospace;
-  --radius-lg:26px;
-  --radius-md:16px;
-  --radius-sm:10px;
-  --max:1180px;
-}
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 
-html[data-theme="dark"] {
-  --bg:#070B18;
-  --bg-soft:#0A1024;
-  --surface:#0E1530;
-  --surface-2:#121A3A;
-  --border:rgba(255,255,255,0.08);
-  --border-strong:rgba(255,255,255,0.14);
-  --text:#EEF3FF;
-  --text-muted:#93A0C7;
-  --text-faint:#5C698F;
-  --primary:#3B7CFF;
-  --primary-2:#1A56E8;
-  --cyan:#33D6FF;
-  --green:#0FAF6A;         /* ← moins brillant */
-  --green-dark:#0A7A4E;    /* ← ajouté */
-  --shadow:rgba(2,6,23,0.55);
-  --notch-fill:#070B18;
-  --on-primary:#06102B;
-}
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="css/style.css">
 
-html[data-theme="light"] {
-  --bg:#F2F6FE;
-  --bg-soft:#E9F0FD;
-  --surface:#FFFFFF;
-  --surface-2:#F5F8FF;
-  --border:rgba(15,30,80,0.10);
-  --border-strong:rgba(15,30,80,0.16);
-  --text:#0B1640;
-  --text-muted:#51608C;
-  --text-faint:#8392B8;
-  --primary:#1659FF;
-  --primary-2:#0B3FC4;
-  --cyan:#0AA8D6;
-  --green:#0EAF74;
-  --shadow:rgba(15,30,80,0.12);
-  --notch-fill:#F2F6FE;
-  --on-primary:#FFFFFF;
-}
-
-/* ============ SCROLLBAR ============ */
-::-webkit-scrollbar { width:9px; }
-::-webkit-scrollbar-track { background:var(--bg-soft); }
-::-webkit-scrollbar-thumb { background:linear-gradient(180deg, var(--primary), var(--primary-2)); border-radius:10px; }
-
-/* ============ UTILITIES ============ */
-.eyebrow {
-  display:inline-flex; align-items:center; gap:8px;
-  font-family:var(--font-mono);
-  font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:1.6px;
-  color:var(--primary);
-  background:color-mix(in srgb, var(--primary) 12%, transparent);
-  border:1px solid color-mix(in srgb, var(--primary) 25%, transparent);
-  padding:7px 16px; border-radius:40px;
-}
-.grad-text {
-  background:linear-gradient(120deg, var(--cyan), var(--primary));
-  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
-}
-.section-head { text-align:center; max-width:640px; margin:0 auto 52px; }
-.section-head h2 { font-family:var(--font-display); font-size:clamp(1.9rem,3.4vw,2.7rem); font-weight:800; letter-spacing:-.5px; margin-top:14px; }
-.section-head p { color:var(--text-muted); margin-top:12px; font-size:1.02rem; }
-
-.btn {
-  display:inline-flex; align-items:center; justify-content:center; gap:8px;
-  font-weight:700; font-size:1rem; padding:15px 34px; border-radius:50px;
-  cursor:pointer; border:none; transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
-  letter-spacing:.2px; white-space:nowrap;
-}
-.btn-primary {
-  background:linear-gradient(120deg, var(--primary), var(--primary-2));
-  color:#fff;
-  box-shadow:0 10px 30px -8px color-mix(in srgb, var(--primary) 60%, transparent);
-}
-.btn-primary:hover { transform:translateY(-3px); box-shadow:0 14px 36px -6px color-mix(in srgb, var(--primary) 70%, transparent); }
-.btn-ghost {
-  background:var(--surface); color:var(--text); border:1.5px solid var(--border-strong);
-}
-.btn-ghost:hover { border-color:var(--primary); color:var(--primary); transform:translateY(-3px); }
-.btn-green {
-  background:linear-gradient(120deg, var(--green), var(--green-dark)); /* ← dégradé mis à jour */
-  color:#06241A; box-shadow:0 10px 26px -8px color-mix(in srgb, var(--green) 55%, transparent);
-}
-.btn-green:hover { transform:translateY(-3px); }
-.btn-sm { padding:11px 22px; font-size:.88rem; }
-
-/* ============ REVEAL ============ */
-.reveal { opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s ease; }
-.reveal.visible { opacity:1; transform:none; }
-
-/* ============ NAVBAR ============ */
-.navbar {
-  position:fixed; top:0; left:0; right:0; z-index:1000;
-  padding:14px 0;
-  background:color-mix(in srgb, var(--bg) 78%, transparent);
-  backdrop-filter:blur(14px) saturate(160%);
-  -webkit-backdrop-filter:blur(14px) saturate(160%);
-  border-bottom:1px solid transparent;
-  transition:background .3s ease, border-color .3s ease;
-}
-.navbar.scrolled { background:color-mix(in srgb, var(--bg) 94%, transparent); border-bottom-color:var(--border); }
-.navbar .container { display:flex; align-items:center; justify-content:space-between; gap:18px; }
-
-.brand { display:flex; align-items:center; gap:10px; }
-.brand .mark {
-  width:38px; height:38px; border-radius:11px;
-  background:linear-gradient(135deg, var(--primary), var(--cyan));
-  display:flex; align-items:center; justify-content:center;
-  font-family:var(--font-display); font-weight:800; color:#fff; font-size:1rem;
-}
-.brand .name { font-family:var(--font-display); font-weight:800; font-size:1.25rem; letter-spacing:-.3px; }
-
-.nav-links { display:flex; align-items:center; gap:30px; }
-.nav-links a { font-size:.92rem; font-weight:600; color:var(--text-muted); transition:color .2s ease; }
-.nav-links a:hover { color:var(--text); }
-
-.nav-right { display:flex; align-items:center; gap:14px; }
-
-.theme-toggle {
-  width:46px; height:26px; border-radius:30px; border:1px solid var(--border-strong);
-  background:var(--surface); position:relative; cursor:pointer; flex-shrink:0;
-  transition:background .3s ease;
-}
-.theme-toggle .knob {
-  position:absolute; top:2px; left:2px; width:20px; height:20px; border-radius:50%;
-  background:linear-gradient(135deg, var(--primary), var(--cyan));
-  display:flex; align-items:center; justify-content:center; font-size:.65rem;
-  transition:left .3s cubic-bezier(.4,0,.2,1);
-}
-html[data-theme="light"] .theme-toggle .knob { left:22px; }
-
-.nav-toggle { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:4px; }
-.nav-toggle span { display:block; width:24px; height:2.5px; background:var(--text); border-radius:4px; transition:all .3s ease; }
-.nav-toggle.active span:nth-child(1) { transform:rotate(45deg) translate(5px,5px); }
-.nav-toggle.active span:nth-child(2) { opacity:0; }
-.nav-toggle.active span:nth-child(3) { transform:rotate(-45deg) translate(5px,-5px); }
-
-.mobile-panel {
-  display:none; flex-direction:column; gap:14px;
-  background:var(--surface); border:1px solid var(--border); border-radius:16px;
-  padding:18px; margin-top:14px;
-}
-.mobile-panel.open { display:flex; }
-.mobile-panel a { font-weight:600; font-size:.95rem; color:var(--text-muted); }
-
-/* ============ HERO ============ */
-.hero { padding:148px 0 90px; position:relative; overflow:hidden; }
-.hero::before {
-  content:''; position:absolute; inset:0; pointer-events:none;
-  background:
-    radial-gradient(ellipse 700px 500px at 85% -10%, color-mix(in srgb, var(--primary) 18%, transparent), transparent 60%),
-    radial-gradient(ellipse 600px 400px at -10% 100%, color-mix(in srgb, var(--cyan) 12%, transparent), transparent 60%);
-}
-.hero-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:64px; align-items:center; position:relative; z-index:2; }
-
-.hero-content h1 {
-  font-family:var(--font-display); font-weight:800; letter-spacing:-1.2px;
-  font-size:clamp(2.2rem,4.4vw,3.5rem); line-height:1.12; margin-bottom:20px;
-}
-.hero-content p { font-size:1.08rem; color:var(--text-muted); max-width:520px; margin-bottom:30px; }
-.hero-actions { display:flex; flex-wrap:wrap; gap:14px; margin-bottom:22px; }
-.hero-note { display:flex; align-items:center; gap:8px; font-size:.85rem; color:var(--text-faint); }
-.hero-note .dot { width:7px; height:7px; border-radius:50%; background:var(--green); box-shadow:0 0 0 4px color-mix(in srgb, var(--green) 25%, transparent); }
-
-/* ---- Signature: betting-slip ticket ---- */
-.ticket {
-  position:relative;
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--radius-lg);
-  box-shadow:0 24px 60px -20px var(--shadow);
-  overflow:visible;
-}
-.ticket-top { padding:26px 28px 22px; }
-.ticket-top .t-label { font-family:var(--font-mono); font-size:.72rem; letter-spacing:1.6px; text-transform:uppercase; color:var(--text-faint); }
-.ticket-top .t-code {
-  font-family:var(--font-mono); font-weight:700; font-size:2.3rem; letter-spacing:5px;
-  color:var(--primary); margin:6px 0 4px;
-}
-.ticket-top .t-sub { font-size:.88rem; color:var(--text-muted); }
-
-.ticket-divider { position:relative; height:0; border-top:2px dashed var(--border-strong); margin:0 0; }
-.ticket-divider::before, .ticket-divider::after {
-  content:''; position:absolute; top:50%; transform:translateY(-50%);
-  width:26px; height:26px; border-radius:50%; background:var(--notch-fill);
-}
-.ticket-divider::before { left:-13px; }
-.ticket-divider::after { right:-13px; }
-
-.ticket-rows { padding:22px 28px 10px; display:flex; flex-direction:column; gap:14px; }
-.ticket-row { display:flex; align-items:center; justify-content:space-between; font-size:.92rem; }
-.ticket-row .k { color:var(--text-muted); }
-.ticket-row .v { font-family:var(--font-mono); font-weight:700; color:var(--text); }
-.ticket-row .v.up { color:var(--green); }
-
-.ticket-foot { padding:18px 28px 26px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
-.ticket-foot .bonus-tag {
-  font-family:var(--font-mono); font-weight:700; font-size:.95rem; color:var(--on-primary);
-  background:linear-gradient(120deg, var(--green), #16B07A); padding:8px 16px; border-radius:30px;
-}
-.ticket-barcode { height:30px; background-image:repeating-linear-gradient(90deg, var(--text-faint) 0 2px, transparent 2px 5px); opacity:.35; margin:0 28px 24px; border-radius:2px; }
-
-/* ============ MARQUEE ============ */
-.marquee-wrap {
-  border-top:1px solid var(--border); border-bottom:1px solid var(--border);
-  background:var(--bg-soft); overflow:hidden; padding:16px 0;
-}
-.marquee-track { display:flex; gap:48px; width:max-content; animation:scrollX 26s linear infinite; }
-@keyframes scrollX { from { transform:translateX(0); } to { transform:translateX(-50%); } }
-.marquee-item { display:flex; align-items:center; gap:10px; font-family:var(--font-mono); font-size:.85rem; font-weight:600; color:var(--text-muted); white-space:nowrap; }
-.marquee-item b { color:var(--text); font-size:.95rem; }
-.marquee-item .sep { color:var(--border-strong); }
-
-/* ============ FEATURES ============ */
-.features { padding:96px 0; }
-.features-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
-.feature-card {
-  background:var(--surface); border:1px solid var(--border); border-radius:22px;
-  padding:34px 28px; transition:transform .35s ease, border-color .35s ease, box-shadow .35s ease;
-}
-.feature-card:hover { transform:translateY(-6px); border-color:color-mix(in srgb, var(--primary) 35%, var(--border)); box-shadow:0 18px 44px -16px var(--shadow); }
-.feature-card .ico {
-  width:50px; height:50px; border-radius:14px; display:flex; align-items:center; justify-content:center;
-  background:color-mix(in srgb, var(--primary) 14%, transparent); margin-bottom:18px; font-size:1.4rem;
-}
-.feature-card h3 { font-family:var(--font-display); font-size:1.18rem; font-weight:700; margin-bottom:8px; }
-.feature-card p { color:var(--text-muted); font-size:.93rem; }
-.feature-card .badge {
-  display:inline-block; margin-top:16px; font-family:var(--font-mono); font-size:.78rem; font-weight:700;
-  color:var(--primary); background:color-mix(in srgb, var(--primary) 10%, transparent); padding:5px 13px; border-radius:30px;
-}
-
-/* ============ TRUST STRIP ============ */
-.trust { padding:0 0 96px; }
-.trust-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
-.trust-item {
-  display:flex; align-items:center; gap:12px; padding:18px 20px;
-  background:var(--surface); border:1px solid var(--border); border-radius:16px;
-}
-.trust-item .ico { font-size:1.3rem; }
-.trust-item span { font-size:.86rem; font-weight:600; color:var(--text-muted); }
-
-/* ============ PROMO TICKET (big) ============ */
-.promo { padding:0 0 96px; }
-.promo-ticket {
-  position:relative; max-width:680px; margin:0 auto;
-  background:linear-gradient(160deg, var(--surface), var(--surface-2));
-  border:1px solid var(--border); border-radius:32px;
-  box-shadow:0 30px 70px -24px var(--shadow);
-  text-align:center; overflow:visible;
-}
-.promo-ticket .pt-top { padding:48px 36px 28px; }
-.promo-ticket .eyebrow { margin-bottom:16px; }
-.promo-ticket .pt-code {
-  font-family:var(--font-mono); font-weight:700; letter-spacing:10px;
-  font-size:clamp(2.6rem,5.4vw,4rem); color:var(--primary);
-}
-.promo-ticket .pt-sub { color:var(--text-muted); margin-top:8px; font-size:.98rem; }
-.promo-ticket .pt-bonus {
-  display:inline-block; margin:22px 0 0; font-family:var(--font-mono); font-weight:700; font-size:1.1rem;
-  color:var(--on-primary); background:linear-gradient(120deg, var(--green), #16B07A);
-  padding:9px 26px; border-radius:40px;
-}
-.promo-ticket .ticket-divider { margin:28px 0 0; }
-.promo-ticket .pt-actions { padding:28px 36px 40px; display:flex; justify-content:center; gap:14px; flex-wrap:wrap; }
-.promo-ticket .pt-fine { font-size:.78rem; color:var(--text-faint); padding:0 36px 30px; }
-
-/* ============ STEPS ============ */
-.steps { padding:0 0 96px; }
-.steps-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; position:relative; }
-.step {
-  background:var(--surface); border:1px solid var(--border); border-radius:22px; padding:30px 26px;
-  transition:transform .3s ease, border-color .3s ease;
-}
-.step:hover { transform:translateY(-5px); border-color:color-mix(in srgb, var(--primary) 30%, var(--border)); }
-.step .num {
-  font-family:var(--font-mono); font-weight:700; font-size:.85rem; color:var(--primary);
-  width:38px; height:38px; border-radius:10px; display:flex; align-items:center; justify-content:center;
-  background:color-mix(in srgb, var(--primary) 12%, transparent); margin-bottom:16px;
-}
-.step h4 { font-family:var(--font-display); font-size:1.08rem; font-weight:700; margin-bottom:6px; }
-.step p { color:var(--text-muted); font-size:.9rem; }
-
-/* ============ FAQ ============ */
-.faq { padding:0 0 96px; }
-.faq-list { max-width:740px; margin:0 auto; display:flex; flex-direction:column; gap:12px; }
-.faq-item { background:var(--surface); border:1px solid var(--border); border-radius:16px; overflow:hidden; }
-.faq-item .q {
-  width:100%; background:none; border:none; padding:20px 24px; font-size:.98rem; font-weight:600;
-  color:var(--text); cursor:pointer; display:flex; justify-content:space-between; align-items:center;
-  text-align:left; gap:16px;
-}
-.faq-item .q:hover { color:var(--primary); }
-.faq-item .q .arrow { flex-shrink:0; font-family:var(--font-mono); color:var(--primary); transition:transform .3s ease; }
-.faq-item .q .arrow.open { transform:rotate(180deg); }
-.faq-item .a {
-  max-height:0; overflow:hidden; transition:max-height .4s ease, padding .3s ease;
-  padding:0 24px; color:var(--text-muted); font-size:.92rem;
-}
-.faq-item .a.open { max-height:260px; padding:0 24px 22px; }
-
-/* ============ FOOTER ============ */
-.footer { padding:44px 0 36px; border-top:1px solid var(--border); }
-.footer-top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; margin-bottom:24px; }
-.footer-brand { display:flex; align-items:center; gap:10px; }
-.footer-brand .name { font-family:var(--font-display); font-weight:800; font-size:1.1rem; }
-.footer-links { display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
-.footer-links a { font-size:.86rem; color:var(--text-muted); transition:color .2s ease; }
-.footer-links a:hover { color:var(--primary); }
-.app-downloads { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
-.app-downloads-label { font-size:.82rem; color:var(--text-muted); white-space:nowrap; }
-.app-icons { display:flex; gap:8px; }
-.app-icon {
-  display:flex; align-items:center; gap:7px;
-  padding:8px 14px; border-radius:12px;
-  background:var(--surface); border:1px solid var(--border-strong); color:var(--text);
-  font-size:.85rem; font-weight:600;
-  transition:transform .25s ease, border-color .25s ease, color .25s ease;
-}
-.app-icon:hover { transform:translateY(-3px); border-color:var(--primary); color:var(--primary); }
-.app-icon-emoji { font-size:1.05rem; line-height:1; }
-.responsible {
-  display:flex; align-items:flex-start; gap:10px; font-size:.8rem; color:var(--text-faint);
-  border-top:1px solid var(--border); padding-top:20px; line-height:1.6;
-}
-.responsible strong { color:var(--text-muted); }
-
-/* ============ TOAST ============ */
-.toast {
-  position:fixed; bottom:28px; left:50%; transform:translateX(-50%) translateY(110px);
-  background:var(--surface); border:1px solid var(--border-strong); color:var(--text);
-  padding:13px 28px; border-radius:50px; font-weight:600; font-size:.9rem;
-  box-shadow:0 14px 40px -10px var(--shadow); transition:transform .5s cubic-bezier(.34,1.56,.64,1), opacity .4s ease;
-  opacity:0; z-index:9999; pointer-events:none; display:flex; align-items:center; gap:8px;
-}
-.toast.show { transform:translateX(-50%) translateY(0); opacity:1; }
-.toast .ic { color:var(--green); }
-
-/* ============ RESPONSIVE ============ */
-@media (max-width:1024px) {
-  .hero-grid { grid-template-columns:1fr; gap:48px; }
-  .hero-content { text-align:center; margin:0 auto; }
-  .hero-content p { margin-left:auto; margin-right:auto; }
-  .hero-actions, .hero-note { justify-content:center; }
-  .ticket { max-width:440px; margin:0 auto; }
-  .features-grid { grid-template-columns:repeat(2,1fr); }
-  .trust-grid { grid-template-columns:repeat(2,1fr); }
-  .steps-grid { grid-template-columns:repeat(2,1fr); }
-  .nav-links { display:none; }
-}
-@media (max-width:768px) {
-  .nav-toggle { display:flex; }
-  .hero { padding:120px 0 60px; }
-  .hero-content h1 { font-size:1.9rem; }
-  .features-grid, .steps-grid, .trust-grid { grid-template-columns:1fr; }
-  .promo-ticket .pt-code { letter-spacing:6px; }
-  .footer-top { flex-direction:column; align-items:flex-start; }
-}
-
-/* ============ PRELOADER ============ */
-#preloader {
-  position:fixed; inset:0; z-index:99999;
-  display:flex; align-items:center; justify-content:center;
-  background:var(--bg); overflow:hidden;
-  transition:opacity .8s ease, filter .8s ease, visibility .8s ease;
-}
-#preloader::before {
-  content:''; position:absolute; inset:0; pointer-events:none;
-  background:
-    radial-gradient(ellipse 600px 420px at 18% 20%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 60%),
-    radial-gradient(ellipse 560px 420px at 85% 80%, color-mix(in srgb, var(--cyan) 12%, transparent), transparent 60%);
-}
-#preloader.preloader-hide { opacity:0; filter:blur(6px); visibility:hidden; pointer-events:none; }
-body.is-loading { overflow:hidden; }
-
-.pl-inner { position:relative; z-index:2; display:flex; flex-direction:column; align-items:center; gap:24px; padding:0 20px; text-align:center; }
-
-.pl-mark {
-  width:54px; height:54px; border-radius:16px;
-  background:linear-gradient(135deg, var(--primary), var(--cyan));
-  display:flex; align-items:center; justify-content:center;
-  font-family:var(--font-display); font-weight:800; color:#fff; font-size:1.15rem;
-  animation:plPulse 1.8s ease-in-out infinite;
-}
-@keyframes plPulse {
-  0%,100% { box-shadow:0 0 0 0 color-mix(in srgb, var(--primary) 35%, transparent); }
-  50% { box-shadow:0 0 0 14px color-mix(in srgb, var(--primary) 0%, transparent); }
-}
-
-.pl-word { display:flex; font-family:var(--font-display); font-weight:800; font-size:clamp(2.4rem,7vw,4.4rem); letter-spacing:2px; position:relative; }
-.pl-word span {
-  display:inline-block; opacity:0; transform:translateY(24px) scale(.85);
-  background:linear-gradient(120deg, var(--cyan), var(--primary));
-  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
-  animation:plLetterIn .7s cubic-bezier(.2,.9,.3,1.3) forwards;
-}
-.pl-word span:nth-child(1){ animation-delay:.05s; }
-.pl-word span:nth-child(2){ animation-delay:.13s; }
-.pl-word span:nth-child(3){ animation-delay:.21s; }
-.pl-word span:nth-child(4){ animation-delay:.29s; }
-.pl-word span:nth-child(5){ animation-delay:.37s; }
-@keyframes plLetterIn { to { opacity:1; transform:translateY(0) scale(1); } }
-
-.pl-word::after {
-  content:''; position:absolute; top:0; left:-40%; width:40%; height:100%;
-  background:linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent);
-  mix-blend-mode:overlay; animation:plSheen 2.4s ease-in-out .9s infinite;
-}
-@keyframes plSheen { 0%{ left:-40%; } 60%,100%{ left:120%; } }
-
-.pl-tagline { font-family:var(--font-mono); font-size:.82rem; color:var(--text-muted); min-height:18px; letter-spacing:.3px; transition:opacity .18s ease; }
-
-.pl-bar-wrap { width:min(280px, 70vw); }
-.pl-bar-track { width:100%; height:4px; border-radius:10px; background:var(--border-strong); overflow:hidden; }
-.pl-bar-fill { width:0%; height:100%; border-radius:10px; background:linear-gradient(90deg, var(--primary), var(--cyan)); }
-.pl-bar-meta { display:flex; justify-content:space-between; margin-top:8px; font-family:var(--font-mono); font-size:.72rem; color:var(--text-faint); letter-spacing:.5px; text-transform:uppercase; }
-.pl-bar-meta .pct { color:var(--primary); font-weight:700; }
-
-.pl-skip {
-  position:absolute; bottom:26px; left:50%; transform:translateX(-50%);
-  font-size:.72rem; color:var(--text-faint); letter-spacing:.4px; cursor:pointer;
-  opacity:.6; transition:opacity .2s ease;
-}
-.pl-skip:hover { opacity:1; }
-
-@media (max-width:480px) {
-  .pl-word { letter-spacing:1px; }
-}
-</style>
 </head>
+
 <body class="is-loading">
 
-<div id="preloader">
-  <div class="pl-inner">
-    <div class="pl-mark">B7</div>
-    <div class="pl-word" aria-label="BELT7">
-      <span>B</span><span>E</span><span>L</span><span>T</span><span>7</span>
-    </div>
-    <div class="pl-bar-wrap">
-      <div class="pl-bar-track"><div class="pl-bar-fill" id="plBarFill"></div></div>
-      <div class="pl-bar-meta"><span>Chargement</span><span class="pct" id="plPct">0%</span></div>
-    </div>
-    <div class="pl-tagline" id="plTagline">Connexion au système 1xbet…</div>
-  </div>
-  <div class="pl-skip" id="plSkip">Cliquer pour passer</div>
-</div>
+  <!-- PRELOADER -->
+  <div id="preloader">
 
-<div class="toast" id="toast"><span class="ic">●</span><span id="toastMsg">Code copié</span></div>
+    <div class="pl-inner">
 
-<!-- NAVBAR -->
-<nav class="navbar" id="navbar">
-  <div class="container">
-    <a href="#" class="brand">
-      <span class="mark">B7</span>
-      <span class="name">BELT7</span>
-    </a>
+      <div class="pl-mark">BT</div>
 
-    <div class="nav-links">
-      <a href="#avantages">Avantages</a>
-      <a href="#comment-ca-marche">Comment ça marche</a>
-      <a href="#faq">FAQ</a>
-    </div>
+      <div class="pl-word" aria-label="BELT">
+        <span>B</span>
+        <span>E</span>
+        <span>L</span>
+        <span>T</span>
+      </div>
 
-    <div class="nav-right">
-      <a href="https://reffpa.com/L?tag=d_5740895m_97c_&site=5740895&ad=97" class="btn btn-primary btn-sm">S'inscrire</a>
-      <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème" aria-pressed="false">
-        <span class="knob" id="themeKnob">☾</span>
-      </button>
-      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-  <div class="container">
-    <div class="mobile-panel" id="mobilePanel">
-      <a href="#avantages">Avantages</a>
-      <a href="#comment-ca-marche">Comment ça marche</a>
-      <a href="#faq">FAQ</a>
-    </div>
-  </div>
-</nav>
+      <div class="pl-bar-wrap">
 
-<!-- HERO -->
-<section class="hero" id="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div class="hero-content reveal">
-        <span class="eyebrow">Code promo officiel 1XBET</span>
-        <h1 style="margin-top:18px;">Activez jusqu'à <span class="grad-text">+200% de bonus</span> sur 1XBET avec le code BELT7</h1>
-        <p>BELT7 est un code lié au bookmaker 1XBET offrant : une grande variété
-d'événements sur lesquels parier, une fonction flexible de
-Constructeur de paris et des options bonus liés uniquement au
-code promo.</p>
-        <div class="hero-actions">
-          <a href="https://reffpa.com/L?tag=d_5740895m_97c_&site=5740895&ad=97" class="btn btn-primary">S'inscrire avec BELT7</a>
-          <button class="btn btn-ghost" onclick="copyCode('BELT7')">Copier le code</button>
+        <div class="pl-bar-track">
+          <div class="pl-bar-fill" id="plBarFill"></div>
         </div>
-        <div class="hero-note"><span class="dot"></span> Dépôt minimum 5000 FCFA (~10$) pour activer son compte et le bonus</div>
-      </div>
 
-      <div class="hero-visual reveal" style="transition-delay:.1s">
-        <div class="ticket">
-          <div class="ticket-top">
-            <div class="t-label">Code promo</div>
-            <div class="t-code">BELT7</div>
-            <div class="t-sub">À saisir lors de l'inscription sur 1XBET</div>
-          </div>
-          <div class="ticket-divider"></div>
-          <div class="ticket-rows">
-            <div class="ticket-row"><span class="k">1XBET sur le marché</span><span class="v">15 ans</span></div>
-            <div class="ticket-row"><span class="k">Joueurs quotidiens 1XBET</span><span class="v up">3M+</span></div>
-            <div class="ticket-row"><span class="k">Pays couverts par le code promo</span><span class="v">62+</span></div>
-            <div class="ticket-row"><span class="k">Bonus offerts par le code promo</span><span class="v up">+200%</span></div>
-          </div>
-          <div class="ticket-foot">
-            <span class="bonus-tag">+200% bonus</span>
-            <button class="btn btn-ghost btn-sm" onclick="copyCode('BELT7')">Copier</button>
-          </div>
-          <div class="ticket-barcode"></div>
+        <div class="pl-bar-meta">
+          <span>Chargement</span>
+          <span class="pct" id="plPct">0%</span>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- MARQUEE -->
-<div class="marquee-wrap">
-  <div class="marquee-track" id="marqueeTrack">
-    <div class="marquee-item"><b>15 ans</b> 1XBET sur le marché <span class="sep">/</span></div>
-    <div class="marquee-item"><b>3M+</b> joueurs quotidiens sur 1XBET <span class="sep">/</span></div>
-    <div class="marquee-item"><b>62+</b> pays couverts par le code promo <span class="sep">/</span></div>
-    <div class="marquee-item"><b>+200%</b> de bonus de bienvenue offert<span class="sep">/</span></div>
-    <div class="marquee-item"><b>1000+</b> jeux casino <span class="sep">/</span></div>
-    <div class="marquee-item"><b>2000+</b> évènements e-sport <span class="sep">/</span></div>
-    <!-- duplicate for seamless loop -->
-    <div class="marquee-item"><b>15 ans</b> 1XBET sur le marché <span class="sep">/</span></div>
-    <div class="marquee-item"><b>3M+</b> joueurs quotidiens sur 1XBET <span class="sep">/</span></div>
-    <div class="marquee-item"><b>62+</b> pays COUVERTS par le code promo <span class="sep">/</span></div>
-    <div class="marquee-item"><b>+200%</b> de bonus de bienvenue offert <span class="sep">/</span></div>
-    <div class="marquee-item"><b>1000+</b> jeux casino <span class="sep">/</span></div>
-    <div class="marquee-item"><b>2000+</b> évènements e-sport <span class="sep">/</span></div>
-  </div>
-</div>
+      </div>
 
-<!-- FEATURES -->
-<section class="features" id="avantages">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Ce que couvre votre code</span>
-      <h2>Une offre complète, <span class="grad-text">trois univers</span></h2>
-      <p>Sport, e-sport et casino : le code BELT7 active votre bonus sur l'ensemble de l'offre 1XBET.</p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card reveal" style="transition-delay:.05s">
-        <div class="ico">⚽</div>
-        <h3>Sport</h3>
-        <p>Plus de 30 disciplines et des milliers d'évènements en direct chaque semaine, avec des cotes parmi les plus compétitives du marché.</p>
-        <span class="badge">30+ disciplines</span>
+      <div class="pl-tagline" id="plTagline">
+        Préparation des codes promotionnels BELT…
       </div>
-      <div class="feature-card reveal" style="transition-delay:.12s">
-        <div class="ico">🎮</div>
-        <h3>E-sport</h3>
-        <p>Suivez et pariez sur plus de 25 e-sports différents, avec plus de 2000 évènements compétitifs disponibles en continu.</p>
-        <span class="badge">2000+ évènements</span>
-      </div>
-      <div class="feature-card reveal" style="transition-delay:.19s">
-        <div class="ico">🎰</div>
-        <h3>Casino</h3>
-        <p>Plus de 1000 jeux : machines à sous, tables classiques et jeux en direct avec croupiers réels.</p>
-        <span class="badge">1000+ jeux</span>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- TRUST -->
-<section class="trust">
-  <div class="container">
-    <div class="trust-grid">
-      <div class="trust-item reveal"><span class="ico">🔒</span><span>Licence internationale attribué par 1XBET </span></div>
-      <div class="trust-item reveal" style="transition-delay:.05s"><span class="ico">💳</span><span>Paiements sécurisés</span></div>
-      <div class="trust-item reveal" style="transition-delay:.1s"><span class="ico">⚡</span><span>Retraits rapides</span></div>
-      <div class="trust-item reveal" style="transition-delay:.15s"><span class="ico">🎧</span><span>Support 1XBET disponible 24/7</span></div>
     </div>
-  </div>
-</section>
 
-<!-- PROMO TICKET -->
-<section class="promo" id="promo">
-  <div class="container">
-    <div class="promo-ticket reveal">
-      <div class="pt-top">
-        <span class="eyebrow">Code promo exclusif</span>
-        <div class="pt-code">BELT7</div>
-        <p class="pt-sub">Saisissez ce code dans le champ "Code promo" lors de votre inscription</p>
-        <span class="pt-bonus">+200% sur votre premier dépôt</span>
-      </div>
-      <div class="ticket-divider"></div>
-      <div class="pt-actions">
-        <a href="https://reffpa.com/L?tag=d_5740895m_97c_&site=5740895&ad=97" class="btn btn-primary">Recevoir Mon Bonus</a>
-        <button class="btn btn-ghost" onclick="copyCode('BELT7')">Copier le code</button>
-      </div>
-      <p class="pt-fine">Dépôt minimum 5000 FCFA (~10$) · Offre réservée aux nouveaux inscrits · 18+</p>
+    <div class="pl-skip" id="plSkip">
+      Cliquer pour passer
     </div>
-  </div>
-</section>
 
-<!-- STEPS -->
-<section class="steps" id="comment-ca-marche">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Trois étapes</span>
-      <h2>Comment <span class="grad-text">ça marche</span></h2>
-      <p>De l'inscription à l'activation du compte par le système 1XBET auquel est lié le code promo.</p>
-    </div>
-    <div class="steps-grid">
-      <div class="step reveal" style="transition-delay:.05s">
-        <div class="num">01</div>
-        <h4>Inscrivez-vous</h4>
-        <p>Créez votre compte 1XBET et indiquez le code <strong>BELT7</strong> dans le champ code promo.</p>
-      </div>
-      <div class="step reveal" style="transition-delay:.12s">
-        <div class="num">02</div>
-        <h4>Activez votre compte</h4>
-        <p>Confirmez votre numéro puis effectuez votre premier dépôt (5000 FCFA minimum).</p>
-      </div>
-      <div class="step reveal" style="transition-delay:.19s">
-        <div class="num">03</div>
-        <h4>Recevez votre bonus</h4>
-        <p>Votre bonus de bienvenue, jusqu'à +200%, est crédité automatiquement sur votre compte une fois que celui-ci a été vérifié par le système mis en place par 1XBET.</p>
-      </div>
-    </div>
   </div>
-</section>
 
-<!-- FAQ -->
-<section class="faq" id="faq">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Questions fréquentes</span>
-      <h2>Besoin d'y voir <span class="grad-text">plus clair</span> ?</h2>
-    </div>
-    <div class="faq-list">
-      <div class="faq-item reveal">
-        <button class="q" onclick="toggleFaq(this)">Comment créer mon compte 1XBET avec le code BELT7 ?<span class="arrow">▾</span></button>
-        <div class="a">Rendez-vous sur le site officiel de 1XBET, cliquez sur « Inscription », renseignez vos coordonnées et saisissez le code <strong>BELT7</strong> dans le champ « Code promo ». Validez puis suivez les instructions pour activer votre compte.</div>
-      </div>
-      <div class="faq-item reveal">
-        <button class="q" onclick="toggleFaq(this)">Comment activer mon compte et débloquer mes coupons ?<span class="arrow">▾</span></button>
-        <div class="a">Après l'inscription, confirmez votre numéro de téléphone puis effectuez une recharge minimale de 5000 FCFA (environ 10$). Vos coupons et votre bonus sont débloqués automatiquement après ce dépôt par le système 1XBET.</div>
-      </div>
-      <div class="faq-item reveal">
-        <button class="q" onclick="toggleFaq(this)">C'est quoi exactement le code promo BELT7 ?<span class="arrow">▾</span></button>
-        <div class="a">BELT7 est un code lié à 1XBET qui vous donne accès à un bonus de bienvenue pouvant atteindre +200% sur votre premier dépôt, applicable sur de nombreux évènements dont il est ambassadeur (le sport, l'e-sport et le casino).</div>
-      </div>
-      <div class="faq-item reveal">
-        <button class="q" onclick="toggleFaq(this)">Je n'arrive pas à débloquer mes coupons, que faire ?<span class="arrow">▾</span></button>
-        <div class="a">Rassurez-vous de bien créer et configurer votre compte, vérifiez que le code a été saisi avant la validation de l'inscription et que le dépôt minimum a bien été effectué. En cas de difficulté, rejoignez notre canal WhatsApp officiel pour être à jour sur tous nos postes.</div>
-      </div>
-    </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <span class="ic">●</span>
+    <span id="toastMsg">Code copié</span>
   </div>
-</section>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <span class="mark" style="width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--cyan));display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;color:#fff;font-size:.85rem;">B7</span>
-        <span class="name">BELT7</span>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+
+    <div class="container">
+
+      <a href="#hero" class="brand" aria-label="Accueil BELT">
+        <span class="mark">BT</span>
+        <span class="name">BELT</span>
+      </a>
+
+      <div class="nav-links">
+
+        <a href="#codes">Codes promo</a>
+        <a href="#avantages">Avantages</a>
+        <a href="#comment-ca-marche">Comment ça marche</a>
+        <a href="#faq">FAQ</a>
+
       </div>
-      <div class="footer-links">
-        <a href="#">Conditions</a>
-        <a href="#">Confidentialité</a>
-        <a href="#">Contact</a>
-        <a href="https://whatsapp.com/channel/0029Vb8IWJlDTkKC3jwMRn2V" class="btn btn-green btn-sm">Canal WhatsApp</a>
-        <div class="app-downloads">
-          <span class="app-downloads-label">Télécharger l'application 1XBET</span>
-          <div class="app-icons">
-            <a href="https://appsharing.net/536d" class="app-icon" aria-label="Télécharger l'application 1XBET pour Android (APK)">
-              <span class="app-icon-emoji">🤖</span><span class="app-icon-text">Android</span>
+
+      <div class="nav-right">
+
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Changer de thème"
+          aria-pressed="false">
+
+          <span class="knob" id="themeKnob">☾</span>
+
+        </button>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false">
+
+          <span></span>
+          <span></span>
+          <span></span>
+
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="container">
+
+      <div class="mobile-panel" id="mobilePanel">
+
+        <a href="#codes">Codes promo</a>
+        <a href="#avantages">Avantages</a>
+        <a href="#comment-ca-marche">Comment ça marche</a>
+        <a href="#faq">FAQ</a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+
+    <div class="container">
+
+      <div class="hero-grid">
+
+        <div class="hero-content reveal">
+
+          <span class="eyebrow">
+            Les meilleurs codes promotionnels BELT
+          </span>
+
+          <h1 style="margin-top:18px;">
+
+            Retrouvez les meilleurs
+            <span class="grad-text">codes promo BELT</span>
+            et les bonus offerts par nos bookmakers
+
+          </h1>
+
+          <p>
+            Retrouvez les meilleurs codes promotionnels,
+            les bonus annoncés et les étapes d’inscription.
+            Chaque ticket présente le bookmaker concerné,
+            son code et les conditions propres à son offre.
+          </p>
+
+          <div class="hero-actions" id="heroPromoActions">
+
+            <a
+              href="#"
+              id="heroSignupLink"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              S'inscrire avec le code sélectionné
+
             </a>
-            <a href="https://appsharing.net/2c5d" class="app-icon" aria-label="Télécharger l'application 1XBET pour iOS (App Store)">
-              <span class="app-icon-emoji">🍏</span><span class="app-icon-text">iOS</span>
-            </a>
+
+            <button
+              class="btn btn-ghost"
+              id="heroCopyButton"
+              type="button">
+
+              Copier le code
+
+            </button>
+
           </div>
+
+          <div class="hero-note" id="heroPromoNote">
+
+            <span class="dot"></span>
+
+            <span>
+              Consultez les conditions propres à l'offre sélectionnée.
+            </span>
+
+          </div>
+
         </div>
+
+
+        <!-- CARROUSEL PRINCIPAL -->
+        <div class="hero-visual reveal" style="transition-delay:.1s">
+
+          <div
+            class="hero-promo-carousel"
+            id="heroPromoCarousel"
+            aria-label="Carrousel des codes promotionnels">
+
+            <div
+              class="hero-promo-track"
+              id="heroPromoTrack">
+            </div>
+
+            <div class="promo-carousel-controls">
+
+              <button
+                class="carousel-arrow"
+                id="heroPromoPrev"
+                type="button"
+                aria-label="Code précédent">
+                ‹
+              </button>
+
+              <div
+                class="carousel-dots"
+                id="heroPromoDots"
+                aria-label="Choisir un code promotionnel">
+              </div>
+
+              <button
+                class="carousel-arrow"
+                id="heroPromoNext"
+                type="button"
+                aria-label="Code suivant">
+                ›
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
+
     </div>
-    <div class="responsible">
-      <span>⚠️</span>
-      <span><strong>18+.</strong> Le jeu comporte des risques : endettement, isolement, dépendance. Jouez avec modération et fixez-vous des limites.</span>
+
+  </section>
+
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap" aria-label="Informations BELT">
+
+    <div class="marquee-track" id="marqueeTrack">
+
+      <div class="marquee-group">
+
+        <div class="marquee-item">
+          <b>Codes BELT</b> plusieurs offres à découvrir
+          <span class="sep">/</span>
+        </div>
+
+        <div class="marquee-item">
+          <b>Bookmakers</b> comparez les offres disponibles
+          <span class="sep">/</span>
+        </div>
+
+        <div class="marquee-item">
+          <b>Un code par fiche</b> copiez le bon code
+          <span class="sep">/</span>
+        </div>
+
+        <div class="marquee-item">
+          <b>Inscription directe</b> via le lien de chaque opérateur
+          <span class="sep">/</span>
+        </div>
+
+        <div class="marquee-item">
+          <b>Conditions</b> propres à chaque offre
+          <span class="sep">/</span>
+        </div>
+
+      </div>
+
     </div>
+
   </div>
-</footer>
 
-<script>
-// ---------- PRELOADER ----------
-(function () {
-  const preloader = document.getElementById('preloader');
-  const barFill = document.getElementById('plBarFill');
-  const pctEl = document.getElementById('plPct');
-  const taglineEl = document.getElementById('plTagline');
-  const skipEl = document.getElementById('plSkip');
-  const messages = [
-    'Connexion au système 1xbet…',
-    'Chargement de l\'interface…',
-    'Disposition des éléments…',
-    'Chargement du code BELT7…',
-    'C\'est presque prêt...'
-  ];
-  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const duration = reduceMotion ? 600 : 17000;
-  const start = performance.now();
-  let msgIndex = 0;
-  let done = false;
 
-  function finishLoading() {
-    if (done) return;
-    done = true;
-    preloader.classList.add('preloader-hide');
-    document.body.classList.remove('is-loading');
-    setTimeout(() => { preloader.style.display = 'none'; }, 850);
-  }
+  <!-- CODES PROMOTIONNELS -->
+  <section class="codes-section" id="codes">
 
-  function tick(now) {
-    if (done) return;
-    const elapsed = now - start;
-    const progress = Math.min(elapsed / duration, 1);
-    const pct = Math.round(progress * 100);
-    barFill.style.width = pct + '%';
-    pctEl.textContent = pct + '%';
+    <div class="container">
 
-    const expectedIndex = Math.min(messages.length - 1, Math.floor(progress * messages.length));
-    if (expectedIndex !== msgIndex) {
-      msgIndex = expectedIndex;
-      taglineEl.style.opacity = 0;
-      setTimeout(() => { taglineEl.textContent = messages[msgIndex]; taglineEl.style.opacity = 1; }, 180);
+      <div class="section-head reveal">
+
+        <span class="eyebrow">Catalogue BELT</span>
+
+        <h2>
+          Nos <span class="grad-text">codes promotionnels</span>
+        </h2>
+
+        <p>
+          Choisissez un ticket bookmaker ci-dessous pour consulter son code,
+          son offre et ses conditions.
+        </p>
+
+      </div>
+
+      <div class="codes-toolbar reveal">
+
+        <div class="codes-count">
+
+          <span class="codes-live-dot"></span>
+
+          <span id="promoCount">1 code disponible</span>
+
+        </div>
+
+      </div>
+
+      <div
+        class="promo-catalog"
+        id="promoCatalog"
+        aria-live="polite">
+      </div>
+
+      <p class="catalog-note">
+
+        Les bonus, dépôts minimums et critères d’éligibilité
+        dépendent du bookmaker et peuvent varier.
+        Vérifiez toujours les conditions présentés sur chaque ticket avant de vous inscrire.
+
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- AVANTAGES -->
+  <section class="features" id="avantages">
+
+    <div class="container">
+
+      <div class="section-head reveal">
+
+        <span class="eyebrow">Ce que couvre votre code</span>
+
+        <h2>
+          Une offre complète, <span class="grad-text">trois univers</span>
+        </h2>
+
+        <p>
+          Les avantages et les services présentés ci-dessous
+          concernent les offres associées aux codes promo BELT.
+        </p>
+
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card reveal" style="transition-delay:.05s">
+
+          <div class="ico">⚽</div>
+
+          <h3>Sport</h3>
+
+          <p>
+            Plus de 30 disciplines et des milliers d'évènements
+            en direct chaque semaine, avec des cotes parmi
+            les plus compétitives du marché.
+          </p>
+
+          <span class="badge">30+ disciplines</span>
+
+        </div>
+
+
+        <div class="feature-card reveal" style="transition-delay:.12s">
+
+          <div class="ico">🎮</div>
+
+          <h3>E-sport</h3>
+
+          <p>
+            Suivez et pariez sur plus de 25 e-sports différents,
+            avec plus de 2000 évènements compétitifs
+            disponibles en continu.
+          </p>
+
+          <span class="badge">2000+ évènements</span>
+
+        </div>
+
+
+        <div class="feature-card reveal" style="transition-delay:.19s">
+
+          <div class="ico">🎰</div>
+
+          <h3>Casino</h3>
+
+          <p>
+            Plus de 1000 jeux : machines à sous, tables classiques
+            et jeux en direct avec croupiers réels.
+          </p>
+
+          <span class="badge">1000+ jeux</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- TRUST -->
+  <section class="trust">
+
+    <div class="container">
+
+      <div class="trust-grid">
+
+        <div class="trust-item reveal">
+
+          <span class="ico">🔒</span>
+
+          <span>
+            Opérateurs et offres présentés selon leurs conditions officielles
+          </span>
+
+        </div>
+
+        <div class="trust-item reveal" style="transition-delay:.05s">
+
+          <span class="ico">💳</span>
+          <span>Paiements sécurisés</span>
+
+        </div>
+
+        <div class="trust-item reveal" style="transition-delay:.1s">
+
+          <span class="ico">⚡</span>
+          <span>Retraits rapides</span>
+
+        </div>
+
+        <div class="trust-item reveal" style="transition-delay:.15s">
+
+          <span class="ico">🎧</span>
+          <span>Assistance proposée par chaque opérateur</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SECOND CARROUSEL -->
+  <section class="promo" id="promo">
+
+    <div class="container">
+
+      <div
+        class="bottom-promo-carousel reveal"
+        id="bottomPromoCarousel"
+        aria-label="Autres codes promotionnels">
+
+        <div
+          class="bottom-promo-track"
+          id="bottomPromoTrack">
+        </div>
+
+        <div class="promo-carousel-controls">
+
+          <button
+            class="carousel-arrow"
+            id="bottomPromoPrev"
+            type="button"
+            aria-label="Ticket précédent">
+            ‹
+          </button>
+
+          <div
+            class="carousel-dots"
+            id="bottomPromoDots"
+            aria-label="Choisir un ticket">
+          </div>
+
+          <button
+            class="carousel-arrow"
+            id="bottomPromoNext"
+            type="button"
+            aria-label="Ticket suivant">
+            ›
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section class="steps" id="comment-ca-marche">
+
+    <div class="container">
+
+      <div class="section-head reveal">
+
+        <span class="eyebrow">Trois étapes</span>
+
+        <h2>
+          Comment <span class="grad-text">ça marche</span>
+        </h2>
+
+        <p>
+          Les étapes générales restent similaires, mais le champ
+          de saisie, les bonus et les conditions varient selon
+          le bookmaker choisi.
+        </p>
+
+      </div>
+
+      <div class="steps-grid">
+
+        <div class="step reveal" style="transition-delay:.05s">
+
+          <div class="num">01</div>
+
+          <h4>Inscrivez-vous</h4>
+
+          <p>
+            Créez votre compte chez le bookmaker choisi
+            et indiquez le code promotionnel affiché sur son ticket.
+          </p>
+
+        </div>
+
+        <div class="step reveal" style="transition-delay:.12s">
+
+          <div class="num">02</div>
+
+          <h4>Activez votre compte</h4>
+
+          <p>
+            Suivez les étapes de vérification et les éventuelles
+            conditions de dépôt indiquées.
+          </p>
+
+        </div>
+
+        <div class="step reveal" style="transition-delay:.19s">
+
+          <div class="num">03</div>
+
+          <h4>Recevez votre bonus</h4>
+
+          <p>
+            Le bonus éventuel est accordé selon les règles
+            et les délais définis par le bookmaker sélectionné.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+    
+  
+  <!-- TUTORIEL VIDÉO -->
+  <section class="belt-video-section" id="tutoriel-video">
+
+    <div class="container">
+
+      <div class="section-head reveal">
+
+        <span class="eyebrow">Guide d'inscription</span>
+
+        <h2>
+          Besoin d'aide pour votre
+          <span class="grad-text">inscription ?</span>
+        </h2>
+
+        <p>
+          Découvrez en vidéo comment vous inscrire chez nos
+          bookmakers partenaires et utiliser votre code
+          promotionnel BELT.
+        </p>
+
+      </div>
+
+      <div class="belt-video-content reveal">
+
+        <div class="belt-video-frame">
+
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            poster="">
+
+            <source
+              src="assets/videos/inscription-bookmakers.mp4"
+              type="video/mp4">
+
+            Votre navigateur ne prend pas en charge la lecture vidéo.
+
+          </video>
+
+        </div>
+
+        <div class="belt-video-caption">
+
+          <span class="belt-video-indicator"></span>
+
+          <p>
+            Tutoriel d'inscription — 1XBET, MELBET et WINWINBET
+          </p>
+
+        </div>
+
+      </div>
+
+      <p class="belt-video-disclaimer">
+        Les conditions d'inscription et les offres peuvent varier
+        selon chaque bookmaker. Vérifiez les conditions présentés avant toute inscription. 18+.
+      </p>
+
+    </div>
+
+  </section>
+ 
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+
+    <div class="container">
+
+      <div class="section-head reveal">
+
+        <span class="eyebrow">Questions fréquentes</span>
+
+        <h2>
+          Besoin d'y voir <span class="grad-text">plus clair</span> ?
+        </h2>
+
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item reveal">
+
+          <button class="q" type="button" onclick="toggleFaq(this)">
+
+            Comment utiliser un code promotionnel BELT ?
+
+            <span class="arrow">▾</span>
+
+          </button>
+
+          <div class="a">
+
+            Choisissez d’abord le bookmaker dans la section
+            « Codes promo », copiez son code promo, puis cliquez
+            sur son bouton d’inscription. Pendant la création
+            du compte, saisissez le code indiqué sur le ticket du bookmaker présent sur le site
+            dans le champ prévu à cet effet. Vérifiez que tout est bien rempli avant de valider l'inscription.
+
+          </div>
+
+        </div>
+
+
+        <div class="faq-item reveal">
+
+          <button class="q" type="button" onclick="toggleFaq(this)">
+
+            Comment activer mon compte et débloquer mes bonus ?
+
+            <span class="arrow">▾</span>
+
+          </button>
+
+          <div class="a">
+
+            Après l’inscription, suivez les étapes de vérification
+            et les éventuelles conditions de dépôt propres
+            au bookmaker choisi sur le site. Les modalités d’activation
+            varient selon l’offre.
+
+          </div>
+
+        </div>
+
+
+        <div class="faq-item reveal">
+
+          <button class="q" type="button" onclick="toggleFaq(this)">
+
+            BELT, c’est quoi ou qui exactement ?
+
+            <span class="arrow">▾</span>
+
+          </button>
+
+          <div class="a">
+
+            BELT est un pronostiqueur dont l'identité demeure
+            mystérieuse jusqu'à aujourd'hui. Reconnu pour son
+            expertise dans l'univers des paris sportifs,
+            il s'est particulièrement distingué par ses sélections
+            à cote 2, qui constituent sa véritable spécialité.
+            Mais BELT ne s'arrête pas là : il est également connu
+            pour ses pronostics lives et grosses cotes,
+            parfois audacieux, mais tout aussi surprenants.
+            Son identité reste inconnue, mais son pseudonyme
+            continue de susciter curiosité et intérêt.
+
+          </div>
+
+        </div>
+
+
+        <div class="faq-item reveal">
+
+          <button class="q" type="button" onclick="toggleFaq(this)">
+
+            Je n'arrive pas à débloquer mes coupons, que faire ?
+
+            <span class="arrow">▾</span>
+
+          </button>
+
+          <div class="a">
+
+            Assurez-vous de bien créer et configurer votre compte,
+            vérifiez que le code a été saisi avant la validation
+            de l'inscription et que les conditions éventuelles
+            ont été respectées. En cas de difficulté, consultez
+            les réseaux sociaux officiels indiqués en bas de page.
+
+          </div>
+
+        </div>
+
+
+        <div class="faq-item reveal">
+
+          <button class="q" type="button" onclick="toggleFaq(this)">
+
+            Les conditions sont-elles identiques chez tous les bookmakers ?
+
+            <span class="arrow">▾</span>
+
+          </button>
+
+          <div class="a">
+
+            Non. Les bonus, les délais,
+            les critères d’éligibilité et la méthode d’activation
+            varient selon chaque Bookmaker. Consultez toujours
+            le ticket du bookmaker présent sur le site et ses conditions.
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container">
+
+      <!-- IDENTITÉ ET NAVIGATION -->
+      <div class="footer-top">
+
+        <div class="footer-brand">
+
+          <span
+            class="mark"
+            style="width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--cyan));display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;color:#fff;font-size:.85rem;">
+
+            BT
+
+          </span>
+
+          <span class="name">BELT</span>
+
+        </div>
+
+
+        <!-- LIEN DU FOOTER -->
+        <nav class="footer-links" aria-label="Navigation du pied de page">
+
+          <a href="#canaux">Canaux</a>
+
+        </nav>
+
+      </div>
+
+
+      <!-- TÉLÉCHARGEMENTS DES APPLICATIONS -->
+      <div class="app-downloads-section">
+
+        <div class="app-downloads-heading">
+
+          <span class="eyebrow">Nos applications</span>
+
+          <h3>Téléchargez vos applications bookmakers</h3>
+
+          <p>
+            Retrouvez les applications officielles
+            sur votre appareil.
+          </p>
+
+        </div>
+
+
+        <div class="app-downloads-grid">
+
+
+          <!-- 1XBET -->
+          <div class="app-downloads">
+
+            <div class="app-downloads-label">
+              <strong>1XBET</strong>
+              <span>Application mobile</span>
+            </div>
+
+            <div class="app-icons">
+
+              <a
+                href="https://appsharing.net/536d"
+                class="app-icon"
+                aria-label="Télécharger 1XBET pour Android"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span class="app-icon-emoji">🤖</span>
+
+                <span class="app-icon-text">
+                  <small>Disponible sur</small>
+                  Android
+                </span>
+
+              </a>
+
+              <a
+                href="https://appsharing.net/2c5d"
+                class="app-icon"
+                aria-label="Télécharger 1XBET pour iOS"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span class="app-icon-emoji">🍏</span>
+
+                <span class="app-icon-text">
+                  <small>Disponible sur</small>
+                  iOS
+                </span>
+
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- MELBET -->
+          <div class="app-downloads">
+
+            <div class="app-downloads-label">
+              <strong>MELBET</strong>
+              <span>Application mobile</span>
+            </div>
+
+            <div class="app-icons">
+
+              <a
+                href="https://appsharing.net/58b6"
+                class="app-icon"
+                aria-label="Télécharger MELBET pour Android"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span class="app-icon-emoji">🤖</span>
+
+                <span class="app-icon-text">
+                  <small>Disponible sur</small>
+                  Android
+                </span>
+
+              </a>
+
+              <a
+                href="https://appsharing.net/31a6"
+                class="app-icon"
+                aria-label="Télécharger MELBET pour iOS"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span class="app-icon-emoji">🍏</span>
+
+                <span class="app-icon-text">
+                  <small>Disponible sur</small>
+                  iOS
+                </span>
+
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- WINWINBET -->
+          <div class="app-downloads">
+
+            <div class="app-downloads-label">
+              <strong>WINWINBET</strong>
+              <span>Application mobile</span>
+            </div>
+
+            <div class="app-icons">
+
+              <a
+                href="https://appsharing.net/5629"
+                class="app-icon"
+                aria-label="Télécharger WINWINBET pour Android"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span class="app-icon-emoji">🤖</span>
+
+                <span class="app-icon-text">
+                  <small>Disponible sur</small>
+                  Android
+                </span>
+
+              </a>
+
+              <a
+                href="https://appsharing.net/2f19"
+                class="app-icon"
+                aria-label="Télécharger WINWINBET pour iOS"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span class="app-icon-emoji">🍏</span>
+
+                <span class="app-icon-text">
+                  <small>Disponible sur</small>
+                  iOS
+                </span>
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- CANAUX -->
+      <section class="footer-info" id="canaux">
+
+        <div class="footer-info-heading">
+
+          <span class="eyebrow">Restons connectés</span>
+
+          <h3>Nos canaux officiels</h3>
+
+          <p>
+            Retrouvez BELT sur ses canaux officiels
+            pour suivre les actualités et les publications.
+          </p>
+
+        </div>
+
+        <!-- Les réseaux sont générés par js/promos.js -->
+        <div
+          class="social-links"
+          id="beltSocialLinks"
+          aria-label="Canaux officiels BELT">
+        </div>
+
+      </section>
+
+
+      <!-- JEU RESPONSABLE -->
+      <div class="responsible">
+
+        <span>⚠️</span>
+
+        <span>
+          <strong>18+.</strong>
+          Le jeu comporte des risques : endettement,
+          isolement et dépendance. Jouez avec modération
+          et fixez-vous des limites.
+        </span>
+
+      </div>
+
+
+      <!-- COPYRIGHT -->
+      <div class="footer-bottom">
+
+        <p>
+          © <span id="beltYear">2026</span> BELT.
+          Tous droits réservés.
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="js/promos.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Année automatique -->
+  <script>
+    const beltYear = document.getElementById("beltYear");
+
+    if (beltYear) {
+      beltYear.textContent = new Date().getFullYear();
     }
+  </script>
 
-    if (progress < 1) requestAnimationFrame(tick);
-    else finishLoading();
-  }
-
-  requestAnimationFrame(tick);
-  skipEl.addEventListener('click', finishLoading);
-})();
-
-// ---------- THEME ----------
-const root = document.documentElement;
-const themeToggle = document.getElementById('themeToggle');
-const themeKnob = document.getElementById('themeKnob');
-
-function setTheme(mode) {
-  root.setAttribute('data-theme', mode);
-  themeToggle.setAttribute('aria-pressed', mode === 'light');
-  themeKnob.textContent = mode === 'light' ? '☀' : '☾';
-}
-
-// init from system preference (session only, no persistence per environment constraints)
-const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-setTheme(prefersLight ? 'light' : 'dark');
-
-themeToggle.addEventListener('click', () => {
-  const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-  setTheme(next);
-});
-
-// ---------- TOAST ----------
-let toastTimeout;
-function showToast(message) {
-  const toast = document.getElementById('toast');
-  document.getElementById('toastMsg').textContent = message;
-  toast.classList.add('show');
-  clearTimeout(toastTimeout);
-  toastTimeout = setTimeout(() => toast.classList.remove('show'), 2200);
-}
-
-// ---------- COPY ----------
-function copyCode(code) {
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(code).then(() => showToast('Code ' + code + ' copié')).catch(() => fallbackCopy(code));
-  } else {
-    fallbackCopy(code);
-  }
-}
-function fallbackCopy(text) {
-  const ta = document.createElement('textarea');
-  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
-  document.body.appendChild(ta); ta.select();
-  try { document.execCommand('copy'); showToast('Code ' + text + ' copié'); }
-  catch (e) { showToast('Copie impossible'); }
-  document.body.removeChild(ta);
-}
-
-// ---------- FAQ ----------
-function toggleFaq(btn) {
-  const item = btn.closest('.faq-item');
-  const answer = item.querySelector('.a');
-  const arrow = btn.querySelector('.arrow');
-  const isOpen = answer.classList.contains('open');
-  document.querySelectorAll('.faq-item .a').forEach(a => {
-    a.classList.remove('open');
-    a.closest('.faq-item').querySelector('.arrow').classList.remove('open');
-  });
-  if (!isOpen) { answer.classList.add('open'); arrow.classList.add('open'); }
-}
-
-// ---------- REVEAL ----------
-const revealEls = document.querySelectorAll('.reveal');
-const io = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-revealEls.forEach(el => io.observe(el));
-
-// ---------- NAVBAR SCROLL ----------
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 40);
-});
-
-// ---------- MOBILE NAV ----------
-const navToggle = document.getElementById('navToggle');
-const mobilePanel = document.getElementById('mobilePanel');
-navToggle.addEventListener('click', () => {
-  navToggle.classList.toggle('active');
-  mobilePanel.classList.toggle('open');
-});
-mobilePanel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  navToggle.classList.remove('active');
-  mobilePanel.classList.remove('open');
-}));
-
-// ---------- SMOOTH ANCHOR SCROLL ----------
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', function(e) {
-    const href = this.getAttribute('href');
-    if (href === '#') return;
-    const target = document.querySelector(href);
-    if (target) { e.preventDefault(); target.scrollIntoView({ behavior:'smooth', block:'start' }); }
-  });
-});
-</script>
 </body>
+
 </html>
